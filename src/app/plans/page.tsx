@@ -61,7 +61,7 @@ const PlansPage = () => {
   const [isMonthly, setIsMonthly] = useState(true);
 
   return (
-    <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+    <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
       <div className="text-center mb-16">
         <motion.p
           initial={{ opacity: 0, y: 10 }}
@@ -74,7 +74,7 @@ const PlansPage = () => {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.1 }}
-          className="text-4xl lg:text-6xl font-black mb-6"
+          className="text-3xl lg:text-5xl font-black mb-6"
         >
           Choose Your <span className="text-primary">Perfect</span> Plan
         </motion.h1>
@@ -113,7 +113,7 @@ const PlansPage = () => {
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: index * 0.1 }}
-            className={`relative rounded-[50px] p-10 border-4 transition-all duration-500 hover:scale-105 ${plan.color}`}
+            className={`relative rounded-3xl p-8 border-2 transition-all duration-500 hover:scale-105 ${plan.color}`}
           >
             {plan.popular && (
               <div className="absolute -top-6 left-1/2 transform -translate-x-1/2 bg-primary text-white px-6 py-2 rounded-full font-black text-xs uppercase tracking-[0.2em] shadow-xl">
@@ -130,7 +130,7 @@ const PlansPage = () => {
             </div>
 
             <div className="mb-10 flex items-baseline space-x-1">
-              <span className="text-4xl lg:text-5xl font-black">Rs.{isMonthly ? plan.price.monthly : plan.price.weekly}</span>
+              <span className="text-3xl lg:text-4xl font-black">Rs.{isMonthly ? plan.price.monthly : plan.price.weekly}</span>
               <span className="text-foreground/40 text-sm font-bold">/{isMonthly ? 'mo' : 'wk'}</span>
             </div>
 
@@ -158,15 +158,15 @@ const PlansPage = () => {
         ))}
       </div>
 
-      <div className="mt-20 text-center">
-         <div className="inline-flex items-center space-x-8 bg-muted/30 px-10 py-6 rounded-[35px] border-2 border-dashed border-foreground/10">
+      <div className="mt-12 text-center">
+         <div className="inline-flex items-center space-x-8 bg-muted/30 px-8 py-5 rounded-3xl border-2 border-dashed border-foreground/10">
             <div className="flex -space-x-3">
-               {[1,2,3].map(i => <div key={i} className="w-12 h-12 bg-muted rounded-full border-4 border-background flex items-center justify-center text-xs font-black">U{i}</div>)}
+               {[1,2,3].map(i => <div key={i} className="w-10 h-10 bg-muted rounded-full border-4 border-background flex items-center justify-center text-xs font-black">U{i}</div>)}
             </div>
             <p className="text-foreground/60 text-sm italic font-medium">
                "FeastBox changed my life! I lost 5kg in 2 months while eating delicious food every day."
                <br />
-               <span className="text-foreground font-black not-italic">— Sarah T., Active Member</span>
+               <span className="text-foreground font-black not-italic text-xs">— Sarah T., Active Member</span>
             </p>
          </div>
       </div>

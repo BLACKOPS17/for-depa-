@@ -93,9 +93,9 @@ const MenuPage = () => {
       <motion.div
         initial={{ opacity: 0, y: 20 }}
         animate={{ opacity: 1, y: 0 }}
-        className="text-center mb-16"
+        className="text-center mb-12"
       >
-        <h1 className="text-4xl lg:text-5xl font-extrabold mb-4">Our Weekly Menu</h1>
+        <h1 className="text-3xl lg:text-4xl font-black mb-4">Our Weekly Menu</h1>
         <p className="text-foreground/60 max-w-2xl mx-auto italic">
           Curated by our top chefs, every dish is prepared with passion and the finest ingredients.
         </p>
@@ -151,7 +151,7 @@ const MenuPage = () => {
               animate={{ opacity: 1, scale: 1 }}
               exit={{ opacity: 0, scale: 0.9 }}
               transition={{ duration: 0.3 }}
-              className="bg-white rounded-[40px] overflow-hidden border border-muted group hover:shadow-2xl transition-all duration-500"
+              className="bg-white rounded-3xl overflow-hidden border border-muted group hover:shadow-xl transition-all duration-500"
             >
               <div className="relative h-64 overflow-hidden">
                 <Image
@@ -174,8 +174,8 @@ const MenuPage = () => {
               
               <div className="p-8">
                 <div className="flex justify-between items-start mb-4">
-                  <h3 className="text-2xl font-extrabold group-hover:text-primary transition-colors">{meal.name}</h3>
-                  <span className="text-xl font-black text-primary">{meal.price}</span>
+                  <h3 className="text-xl font-black group-hover:text-primary transition-colors">{meal.name}</h3>
+                  <span className="text-lg font-black text-primary">{meal.price}</span>
                 </div>
                 <p className="text-foreground/60 text-sm mb-6 line-clamp-2 italic leading-relaxed">
                   "{meal.description}"
@@ -209,7 +209,7 @@ const MenuPage = () => {
       </motion.div>
       
       {filteredMeals.length === 0 && (
-        <div className="text-center py-20 bg-muted rounded-[40px] border-2 border-dashed border-foreground/10">
+        <div className="text-center py-16 bg-muted/20 rounded-3xl border-2 border-dashed border-foreground/10">
           <Utensils size={64} className="mx-auto text-foreground/20 mb-4" />
           <p className="text-2xl font-bold text-foreground/40">No meals found for this selection.</p>
         </div>
